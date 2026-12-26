@@ -6,9 +6,9 @@ research, AI security, and cyber threat intelligence.
 
 ## Laboratories
 
-| ID | Topic | Status |
-|---|---|---|
-| 001 | x86-64 Registers, Memory and Byte Order | In Progress |
+| ID | Topic | Status | Report |
+|---|---|---|---|
+| 001 | x86-64 Registers, Stack Memory and Little-Endian Analysis Using GDB | Completed | [Read Report](./01-registers/report.md) |
 
 ## Ethics
 
