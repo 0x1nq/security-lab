@@ -9,6 +9,7 @@ research, AI security, and cyber threat intelligence.
 | ID | Topic | Status | Report |
 |---|---|---|---|
 | 001 | x86-64 Registers, Stack Memory and Little-Endian Analysis Using GDB | Completed | [Read Report](./01-registers/report.md) |
+| 002 | C Pointer Semantics and Memory Addressing Using GDB | Completed | [Read Report](./02-pointers/report.md) |
 
 ## Ethics
 
